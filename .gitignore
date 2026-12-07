@@ -1,0 +1,13 @@
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.DS_Store
+
+# big or regenerated data
+work/
+raw/nation.csv
+
+# timelapse frames (the finished GIF in maps/ is kept)
+maps/timelapse_frames/
